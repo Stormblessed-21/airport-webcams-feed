@@ -1,0 +1,40 @@
+name: Update YouTube feed
+
+on:
+  schedule:
+    - cron: '17 */3 * * *'     # every 3 hours (UTC), at :17 past
+  workflow_dispatch:           # "Run workflow" button for a manual update
+  push:
+    paths: ['data/cams.json']  # refresh right after you edit the camera list
+
+permissions:
+  contents: write              # lets the job save the feed back to this repository
+
+concurrency:
+  group: update-feed
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Build feed
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: node scripts/build-feed.mjs
+      - name: Save feed
+        run: |
+          git config user.name "airport-webcams-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add feed/
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update feed $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
