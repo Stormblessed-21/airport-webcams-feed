@@ -1,0 +1,589 @@
+[
+ {
+  "iata": "LAS",
+  "label": "Las Vegas Airport Live 24/7",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@LASVEGASAIRPORTLIVE/streams",
+  "note": "24/7 automated camera with ATC audio, runways 26L/26R"
+ },
+ {
+  "iata": "LAS",
+  "label": "Flightradar24 Las Vegas stream (YouTube video)",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/watch?v=cn8_34TuMaM",
+  "note": "24/7 automated stream with aircraft tags"
+ },
+ {
+  "iata": "LAS",
+  "label": "Happy Landings",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@HappyLandingsVegas/streams",
+  "note": "A few times a month; streams can run 11+ hours"
+ },
+ {
+  "iata": "SXM",
+  "label": "Maho Beach automated camera (CamStreamer)",
+  "kind": "page",
+  "url": "https://camstreamer.com/live/stream/691426711-sint-maarten-airport-sxm-camstreamer",
+  "note": "24/7, tracks aircraft over Maho Beach, with ATC audio"
+ },
+ {
+  "iata": "SXM",
+  "label": "Maho Beach webcam (CamStreamer)",
+  "kind": "page",
+  "url": "https://camstreamer.com/live/stream/254909988-new-live-webcam-feb-16-2024-maho"
+ },
+ {
+  "iata": "ACE",
+  "label": "Lanzarote Airport LIVE 24/7 (CamStreamer)",
+  "kind": "page",
+  "url": "https://camstreamer.com/live/stream/763279763-ace-lanzarote-airport-live-24-7",
+  "note": "24/7 arrivals and departures"
+ },
+ {
+  "iata": "ACE",
+  "label": "Lanzarote Airport (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/spain/lanzarote-airport-53732/"
+ },
+ {
+  "iata": "RNO",
+  "label": "Reno Airport LIVE 24/7 (CamStreamer)",
+  "kind": "page",
+  "url": "https://camstreamer.com/live/stream/837936405-rno-reno-airport-live-24-7",
+  "note": "From atop the Grand Sierra Resort"
+ },
+ {
+  "iata": "SBH",
+  "label": "St. Barth airport camera 2 (CamStreamer)",
+  "kind": "page",
+  "url": "https://camstreamer.com/live/stream/3145",
+  "note": "One of the world's trickiest approaches"
+ },
+ {
+  "iata": "SBH",
+  "label": "Gustaf III Airport (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/france/gustaf-iii-airport-135261/"
+ },
+ {
+  "iata": "BTV",
+  "label": "BTV Airport South (CamStreamer)",
+  "kind": "page",
+  "url": "https://camstreamer.com/live/stream/8908-btv-airport-south"
+ },
+ {
+  "iata": "BTV",
+  "label": "Burlington International (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/united-states/burlington-international-airport-435708/"
+ },
+ {
+  "iata": "ART",
+  "label": "Watertown International (CamStreamer)",
+  "kind": "page",
+  "url": "https://camstreamer.com/live/stream/136884211-watertown-international-airport"
+ },
+ {
+  "iata": "ENJB",
+  "label": "Jarlsberg Airfield (CamStreamer)",
+  "kind": "page",
+  "url": "https://camstreamer.com/live/stream/1034-jarlsberg-airport"
+ },
+ {
+  "iata": "LSZQ",
+  "label": "Bressaucourt runway 25 east (CamStreamer)",
+  "kind": "page",
+  "url": "https://camstreamer.com/live/stream/174104237-lszq-east-runway-25",
+  "note": "Approach and windsock"
+ },
+ {
+  "iata": "LAX",
+  "label": "Airline Videos",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@AIRLINEVIDEOS/streams",
+  "note": "Long live shows from the H Hotel rooftop by LAX"
+ },
+ {
+  "iata": "LAX",
+  "label": "Cali Planes",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@caliplanes/streams",
+  "note": "LAX, SFO, San Jose and Burbank"
+ },
+ {
+  "iata": "SFO",
+  "label": "Cali Planes",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@caliplanes/streams",
+  "note": "SFO, LAX, San Jose and Burbank"
+ },
+ {
+  "iata": "SJC",
+  "label": "Cali Planes",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@caliplanes/streams",
+  "note": "San Jose, SFO, LAX and Burbank"
+ },
+ {
+  "iata": "BUR",
+  "label": "Cali Planes",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@caliplanes/streams",
+  "note": "Burbank, LAX, SFO and San Jose"
+ },
+ {
+  "iata": "LHR",
+  "label": "Big Jet TV",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/channel/UCkQef3Fidr7tm3gNuXgGKPw/streams",
+  "note": "Live shows with commentary; famous for storm days",
+  "embed": "https://www.youtube.com/embed/live_stream?channel=UCkQef3Fidr7tm3gNuXgGKPw"
+ },
+ {
+  "iata": "LHR",
+  "label": "Flight Focus 365",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@FlightFocus365/streams",
+  "note": "Long streams, many overnight"
+ },
+ {
+  "iata": "LHR",
+  "label": "Planecaster",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@Planecaster/streams",
+  "note": "Streams from London"
+ },
+ {
+  "iata": "LGW",
+  "label": "SDTV Live Aviation",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@SDTVLiveAviation/streams"
+ },
+ {
+  "iata": "MAN",
+  "label": "Airliners Live",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@AirlinersLive/streams",
+  "note": "About four shows a week, Manchester or Vancouver"
+ },
+ {
+  "iata": "YVR",
+  "label": "Airliners Live",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@AirlinersLive/streams",
+  "note": "About four shows a week, Vancouver or Manchester"
+ },
+ {
+  "iata": "MAN",
+  "label": "Macc Aviation",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@MaccAviation/streams"
+ },
+ {
+  "iata": "MAN",
+  "label": "Think Planes",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@ThinkPlanes/streams",
+  "note": "Also Innsbruck and Corfu"
+ },
+ {
+  "iata": "EDI",
+  "label": "Plane Sailing Aviation",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@PlaneSailingAviation/streams",
+  "note": "Edinburgh and Newcastle"
+ },
+ {
+  "iata": "NCL",
+  "label": "Plane Sailing Aviation",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@PlaneSailingAviation/streams",
+  "note": "Newcastle and Edinburgh"
+ },
+ {
+  "iata": "DUB",
+  "label": "DubJet Aviation Videos",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@DubJetAV/streams"
+ },
+ {
+  "iata": "DUB",
+  "label": "EU Plane Spotters",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@euplanespotters/streams",
+  "note": "A few times a month, 11+ hour streams"
+ },
+ {
+  "iata": "AMS",
+  "label": "Euro Aviation TV",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@EuroAviationTV/streams"
+ },
+ {
+  "iata": "LIS",
+  "label": "Aviação TV",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@AviacaoTV/streams",
+  "note": "Most days"
+ },
+ {
+  "iata": "FNC",
+  "label": "Madeira Airport Spotting",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@MadeiraAirport/streams",
+  "note": "Several times a week, 5 to 8 hours each"
+ },
+ {
+  "iata": "GRU",
+  "label": "Golf Oscar Romeo",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@GolfOscarRomeo/streams",
+  "note": "Guarulhos, Congonhas, Campinas and Campo de Marte"
+ },
+ {
+  "iata": "CGH",
+  "label": "Golf Oscar Romeo",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@GolfOscarRomeo/streams",
+  "note": "Congonhas, Guarulhos, Campinas and Campo de Marte"
+ },
+ {
+  "iata": "VCP",
+  "label": "Golf Oscar Romeo",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@GolfOscarRomeo/streams",
+  "note": "Campinas, Guarulhos and Congonhas"
+ },
+ {
+  "iata": "REC",
+  "label": "Papa Charlie Golf",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@papacharliegolfBR/streams"
+ },
+ {
+  "iata": "POA",
+  "label": "Câmera Aeroporto Salgado Filho",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@CameraAeroportoSalgadoFilho/streams"
+ },
+ {
+  "iata": "POA",
+  "label": "Porto Alegre International (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/brazil/porto-alegre-international-airport-547029/"
+ },
+ {
+  "iata": "BNE",
+  "label": "Julia Flights",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@juliaflights/streams",
+  "note": "Brisbane and Sydney"
+ },
+ {
+  "iata": "BNE",
+  "label": "Only Planes Network",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@OnlyPlanesNetwork/streams"
+ },
+ {
+  "iata": "SYD",
+  "label": "SydSquad",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@SydSquad/streams",
+  "note": "Three or four times a month"
+ },
+ {
+  "iata": "SYD",
+  "label": "Sydney Airport webcam (WorldCams)",
+  "kind": "page",
+  "url": "https://worldcams.tv/australia/sydney/airport",
+  "note": "Live a few times a week"
+ },
+ {
+  "iata": "ADL",
+  "label": "Plane Spotting with Pomfus & Mark",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@planespottingwithpomfusandmark/streams",
+  "note": "Adelaide"
+ },
+ {
+  "iata": "YUL",
+  "label": "Wake Turbulence",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@waketurbulence747/streams",
+  "note": "Montréal-Trudeau and Toronto"
+ },
+ {
+  "iata": "YYZ",
+  "label": "Wake Turbulence",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/@waketurbulence747/streams",
+  "note": "Toronto and Montréal-Trudeau"
+ },
+ {
+  "iata": "SEA",
+  "label": "Rainier Aviation live (YouTube search)",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/results?search_query=Rainier+Aviation+live+SEA&sp=EgJAAQ%253D%253D",
+  "note": "24/7 stream with Mount Rainier in view"
+ },
+ {
+  "iata": "MSP",
+  "label": "MSP Airport Live (YouTube search)",
+  "kind": "youtube",
+  "url": "https://www.youtube.com/results?search_query=MSP+Airport+Live&sp=EgJAAQ%253D%253D",
+  "note": "A few times a week from the viewing area"
+ },
+ {
+  "iata": "ZRH",
+  "label": "Zurich Airport official webcams",
+  "kind": "page",
+  "url": "https://www.flughafen-zuerich.ch/en/passengers/experience/experiences/webcams",
+  "note": "Midfield, Dock B and more"
+ },
+ {
+  "iata": "DUS",
+  "label": "Düsseldorf Airport livestreams (official)",
+  "kind": "page",
+  "url": "https://www.dus.com/en/enjoy/webcams",
+  "note": "Five cameras; a few minutes delayed"
+ },
+ {
+  "iata": "HAM",
+  "label": "Hamburg Airport webcams (official)",
+  "kind": "page",
+  "url": "https://hamburg-airport.de/en/webcam-12440",
+  "note": "Terminal and both aprons"
+ },
+ {
+  "iata": "BFI",
+  "label": "King County International cameras (official)",
+  "kind": "page",
+  "url": "https://kingcounty.gov/en/dept/executive-services/transit-transportation-roads/airport/live-cameras",
+  "note": "Images refresh about every 30 seconds"
+ },
+ {
+  "iata": "CLM",
+  "label": "William R. Fairchild International cameras (WSDOT)",
+  "kind": "page",
+  "url": "https://wsdot.wa.gov/travel/aviation/airports-list/william-r-fairchild-international",
+  "note": "Links to the airport's YouTube streams"
+ },
+ {
+  "iata": "CLM",
+  "label": "Fairchild International (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/united-states/fairchild-international-airport-539714/"
+ },
+ {
+  "iata": "FRD",
+  "label": "Friday Harbor Airport cameras (WSDOT)",
+  "kind": "page",
+  "url": "https://wsdot.wa.gov/travel/aviation/airports-list/friday-harbor"
+ },
+ {
+  "iata": "FRD",
+  "label": "Friday Harbor Airport (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/united-states/friday-harbor-airport-260547/"
+ },
+ {
+  "iata": "WBU",
+  "label": "Boulder Municipal Airport webcams (City of Boulder)",
+  "kind": "page",
+  "url": "https://bouldercolorado.gov/airport-webcams"
+ },
+ {
+  "iata": "SQL",
+  "label": "San Carlos Airport public webcams (San Mateo County)",
+  "kind": "page",
+  "url": "https://publicworks.smcgov.org/san-carlos-airport-public-webcams"
+ },
+ {
+  "iata": "PHL",
+  "label": "FOX 29 Philadelphia airport camera",
+  "kind": "page",
+  "url": "https://www.fox29.com/philadelphia-international-airport-camera"
+ },
+ {
+  "iata": "JFK",
+  "label": "New York JFK webcam (WorldCams)",
+  "kind": "page",
+  "url": "https://worldcams.tv/united-states/new-york/jfk-airport",
+  "note": "Live a few times a week, plus replays"
+ },
+ {
+  "iata": "FRA",
+  "label": "Frankfurt Airport webcam (WorldCams)",
+  "kind": "page",
+  "url": "https://worldcams.tv/germany/frankfurt-am-main/frankfurt-airport",
+  "note": "Plane-spotting streams during the day"
+ },
+ {
+  "iata": "LAX",
+  "label": "Los Angeles Airport (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/united-states/los-angeles-airport-50008/"
+ },
+ {
+  "iata": "DCA",
+  "label": "Reagan National Airport 4K (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/united-states/ronald-reagan-national-airport-4k-516306/"
+ },
+ {
+  "iata": "DCA",
+  "label": "Reagan National Airport (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/united-states/reagan-national-airport-dca-361228/"
+ },
+ {
+  "iata": "SYR",
+  "label": "Syracuse Airport (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/united-states/syracuse-airport-104405/"
+ },
+ {
+  "iata": "K3N6",
+  "label": "Old Bridge Airport (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/united-states/old-bridge-airport-97356/"
+ },
+ {
+  "iata": "KHRF",
+  "label": "Ravalli County Airport (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/united-states/ravalli-county-airport-34048/"
+ },
+ {
+  "iata": "Z41",
+  "label": "Lake Hood (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/united-states/lake-hood-seaplane-base-21147/",
+  "note": "World's busiest seaplane base"
+ },
+ {
+  "iata": "PSP",
+  "label": "Palm Springs Air Museum (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/united-states/palm-springs-air-museum-342076/",
+  "note": "Next to Palm Springs International"
+ },
+ {
+  "iata": "MEX",
+  "label": "Mexico City Airport (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/mexico/mexico-city-airport-597037/"
+ },
+ {
+  "iata": "SPR",
+  "label": "John Greif II Airport (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/belize/john-greif-2-airport-577752/",
+  "note": "San Pedro, Belize"
+ },
+ {
+  "iata": "GRU",
+  "label": "São Paulo Guarulhos (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/brazil/guarulhos-international-airport-511784/"
+ },
+ {
+  "iata": "PRG",
+  "label": "Prague Airport runway (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/czechia/prague-airport-runway-167314/"
+ },
+ {
+  "iata": "PRG",
+  "label": "Václav Havel Prague International (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/czechia/vaclav-havel-prague-international-airport-417620/"
+ },
+ {
+  "iata": "ATH",
+  "label": "Athens International (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/greece/athens-international-airport-504602/"
+ },
+ {
+  "iata": "TFN",
+  "label": "Tenerife North (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/spain/tenerife-north-airport-380646/"
+ },
+ {
+  "iata": "GOH",
+  "label": "Nuuk Airport (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/denmark/nuuk-airport-362159/"
+ },
+ {
+  "iata": "WLG",
+  "label": "Wellington Airport (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/new-zealand/wellington-airport-74613/"
+ },
+ {
+  "iata": "WLG",
+  "label": "Lyall Bay, Wellington approach (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/new-zealand/lyall-bay-419748/",
+  "note": "Beach right under the approach"
+ },
+ {
+  "iata": "HND",
+  "label": "Tokyo Haneda (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/japan/tokyo-haneda-international-airport-503671/"
+ },
+ {
+  "iata": "NRT",
+  "label": "Narita International (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/japan/narita-international-airport-173432/"
+ },
+ {
+  "iata": "ITM",
+  "label": "Osaka Itami (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/japan/osaka-international-airport-239001/"
+ },
+ {
+  "iata": "FUK",
+  "label": "Fukuoka Airport (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/japan/fukuoka-airport-355509/"
+ },
+ {
+  "iata": "CTS",
+  "label": "New Chitose, Sapporo (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/japan/new-chitose-airport-25935/"
+ },
+ {
+  "iata": "OKA",
+  "label": "Naha Airport (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/japan/naha-airport-65968/"
+ },
+ {
+  "iata": "NGS",
+  "label": "Nagasaki Airport (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/japan/nagasaki-airport-18354/"
+ },
+ {
+  "iata": "OBO",
+  "label": "Tokachi-Obihiro Airport (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/japan/obihiro-airport-428127/"
+ },
+ {
+  "iata": "AOJ",
+  "label": "Aomori Airport (tabi.cam)",
+  "kind": "page",
+  "url": "https://tabi.cam/japan/aomori-airport-171038/"
+ }
+]
