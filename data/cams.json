@@ -585,5 +585,75 @@
   "label": "Aomori Airport (tabi.cam)",
   "kind": "page",
   "url": "https://tabi.cam/japan/aomori-airport-171038/"
+ },
+ {
+  "iata": "DFW",
+  "label": "DFW International Airport (TravelTV)",
+  "kind": "page",
+  "url": "https://www.traveltv.com/cameras/dfw-international-airport",
+  "note": "Live video; opens on TravelTV"
+ },
+ {
+  "iata": "ATL",
+  "label": "Hartsfield-Jackson Atlanta (TravelTV)",
+  "kind": "page",
+  "url": "https://www.traveltv.com/cameras/hartsfield-jackson-international-airport",
+  "note": "Live video; opens on TravelTV"
+ },
+ {
+  "iata": "PHL",
+  "label": "Philadelphia International (TravelTV)",
+  "kind": "page",
+  "url": "https://www.traveltv.com/cameras/philadelphia-international-airport",
+  "note": "Live video; opens on TravelTV"
+ },
+ {
+  "iata": "STL",
+  "label": "St. Louis Lambert Field (TravelTV)",
+  "kind": "page",
+  "url": "https://www.traveltv.com/cameras/lambert-field",
+  "note": "Live video; opens on TravelTV"
+ },
+ {
+  "iata": "JAX",
+  "label": "Jacksonville International (TravelTV)",
+  "kind": "page",
+  "url": "https://www.traveltv.com/cameras/jacksonville-international-airport",
+  "note": "Live video; opens on TravelTV"
+ },
+ {
+  "iata": "BOI",
+  "label": "Boise Airport (TravelTV)",
+  "kind": "page",
+  "url": "https://www.traveltv.com/cameras/boise-airport",
+  "note": "Live video; opens on TravelTV"
+ },
+ {
+  "iata": "ERI",
+  "label": "Erie International (TravelTV)",
+  "kind": "page",
+  "url": "https://www.traveltv.com/cameras/erie-international-airport",
+  "note": "Live video; opens on TravelTV"
+ },
+ {
+  "iata": "PGV",
+  "label": "Pitt-Greenville Airport (TravelTV)",
+  "kind": "page",
+  "url": "https://www.traveltv.com/cameras/pitt-greenville-airport",
+  "note": "Live video; opens on TravelTV"
+ },
+ {
+  "iata": "EWN",
+  "label": "New Bern Airport (TravelTV)",
+  "kind": "page",
+  "url": "https://www.traveltv.com/cameras/new-bern-airport",
+  "note": "Live video; opens on TravelTV"
+ },
+ {
+  "iata": "KC77",
+  "label": "Poplar Grove Airport (TravelTV)",
+  "kind": "page",
+  "url": "https://www.traveltv.com/cameras/poplar-grove-airport",
+  "note": "Live video; opens on TravelTV. Home of the Vintage Wings & Wheels Museum"
  }
 ]
